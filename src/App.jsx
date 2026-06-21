@@ -32,7 +32,7 @@ function App() {
           <option value={bill / 10}>Acceptable (10%)</option>
           <option value={bill / 4}>Nice Service (25%)</option>
           <option value={bill / 2}>Generous Tipper (50%)</option>
-          <option value={((3 * bill) / 4) * 100}>Amazing (75%)</option>
+          <option value={(3 * bill) / 4}>Amazing (75%)</option>
           <option value={bill}>10/10 Service (100%)</option>
         </select>
         <br />
@@ -42,7 +42,7 @@ function App() {
           <option value={bill / 10}>Acceptable (10%)</option>
           <option value={bill / 4}>Nice Service (25%)</option>
           <option value={bill / 2}>Generous Tipper (50%)</option>
-          <option value={((3 * bill) / 4) * 100}>Amazing (75%)</option>
+          <option value={(3 * bill) / 4}>Amazing (75%)</option>
           <option value={bill}>10/10 Service (100%)</option>
         </select>
 
